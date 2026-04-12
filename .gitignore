@@ -1,0 +1,13 @@
+# Backend
+backend/__pycache__/
+backend/.env
+backend/instance/
+backend/uploads/
+*.db
+
+# Frontend
+frontend/node_modules/
+
+# General
+.DS_Store
+Thumbs.db
